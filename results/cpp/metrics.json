@@ -1,0 +1,30 @@
+{
+  "circle": {
+    "dls": {"status": "completed", "mean_error_mm": 0.382718, "rmse_mm": 0.503157, "max_error_mm": 1.574762, "std_mm": 0.326641, "joint_limit_violations": 0, "mean_solve_time_s": 0.000392},
+    "jacobian": {"status": "completed", "mean_error_mm": 0.196843, "rmse_mm": 0.356811, "max_error_mm": 1.467065, "std_mm": 0.297602, "joint_limit_violations": 0, "mean_solve_time_s": 0.000399},
+    "mpc2": {"status": "completed", "mean_error_mm": 0.012787, "rmse_mm": 0.013614, "max_error_mm": 0.019628, "std_mm": 0.004671, "joint_limit_violations": 0, "mean_solve_time_s": 0.004441, "eu_max_per_m": 8.440e-08, "rmse_u_per_m": 1.027e-08, "mean_newton_iters": 16.26},
+    "mpc5": {"status": "completed", "mean_error_mm": 0.012680, "rmse_mm": 0.013484, "max_error_mm": 0.019826, "std_mm": 0.004584, "joint_limit_violations": 0, "mean_solve_time_s": 0.013503, "eu_max_per_m": 8.508e-08, "rmse_u_per_m": 1.030e-08, "mean_newton_iters": 16.42}
+  },
+  "circle3d": {
+    "dls": {"status": "completed", "mean_error_mm": 0.355129, "rmse_mm": 0.412032, "max_error_mm": 0.744119, "std_mm": 0.208935, "joint_limit_violations": 0, "mean_solve_time_s": 0.000355},
+    "mpc5": {"status": "completed", "mean_error_mm": 0.022371, "rmse_mm": 0.024276, "max_error_mm": 0.036046, "std_mm": 0.009428, "joint_limit_violations": 0, "mean_solve_time_s": 0.012282, "eu_max_per_m": 8.223e-08, "rmse_u_per_m": 1.009e-08, "mean_newton_iters": 15.08}
+  },
+  "circle_fast": {
+    "dls": {"status": "completed", "mean_error_mm": 1.181860, "rmse_mm": 1.800963, "max_error_mm": 5.994965, "std_mm": 1.358924, "joint_limit_violations": 0, "mean_solve_time_s": 0.000387},
+    "jacobian": {"status": "completed", "mean_error_mm": 0.594676, "rmse_mm": 1.159204, "max_error_mm": 4.850979, "std_mm": 0.995045, "joint_limit_violations": 0, "mean_solve_time_s": 0.000390},
+    "mpc2": {"status": "completed", "mean_error_mm": 0.277148, "rmse_mm": 0.402028, "max_error_mm": 0.978362, "std_mm": 0.291231, "joint_limit_violations": 0, "mean_solve_time_s": 0.005756, "eu_max_per_m": 5.857e-04, "rmse_u_per_m": 1.091e-04, "mean_newton_iters": 21.57},
+    "mpc5": {"status": "completed", "mean_error_mm": 0.220653, "rmse_mm": 0.300597, "max_error_mm": 0.709902, "std_mm": 0.204135, "joint_limit_violations": 0, "mean_solve_time_s": 0.018519, "eu_max_per_m": 1.050e-03, "rmse_u_per_m": 2.029e-04, "mean_newton_iters": 23.15}
+  },
+  "extend": {
+    "dls": {"status": "plant instability (snap) at t=5.40s, jump 10.0 mm", "mean_error_mm": 1.820084, "rmse_mm": 3.162800, "max_error_mm": 15.250089, "std_mm": 2.586619, "joint_limit_violations": 0, "mean_solve_time_s": 0.001397},
+    "jacobian": {"status": "plant instability (snap) at t=7.80s, jump 13.1 mm", "mean_error_mm": 4.357854, "rmse_mm": 6.937711, "max_error_mm": 25.197611, "std_mm": 5.398235, "joint_limit_violations": 0, "mean_solve_time_s": 0.003570},
+    "mpc2": {"status": "completed", "mean_error_mm": 0.035619, "rmse_mm": 0.035942, "max_error_mm": 0.037253, "std_mm": 0.004811, "joint_limit_violations": 0, "mean_solve_time_s": 0.002942, "eu_max_per_m": 2.775e-09, "rmse_u_per_m": 4.603e-10, "mean_newton_iters": 12.12},
+    "mpc5": {"status": "completed", "mean_error_mm": 0.035033, "rmse_mm": 0.035851, "max_error_mm": 0.048245, "std_mm": 0.007613, "joint_limit_violations": 0, "mean_solve_time_s": 0.010471, "eu_max_per_m": 4.933e-09, "rmse_u_per_m": 7.558e-10, "mean_newton_iters": 13.66}
+  },
+  "line": {
+    "dls": {"status": "completed", "mean_error_mm": 0.091796, "rmse_mm": 0.095646, "max_error_mm": 0.146357, "std_mm": 0.026862, "joint_limit_violations": 0, "mean_solve_time_s": 0.000340},
+    "jacobian": {"status": "completed", "mean_error_mm": 0.067405, "rmse_mm": 0.075617, "max_error_mm": 0.132593, "std_mm": 0.034271, "joint_limit_violations": 0, "mean_solve_time_s": 0.000355},
+    "mpc2": {"status": "completed", "mean_error_mm": 0.008669, "rmse_mm": 0.008742, "max_error_mm": 0.008967, "std_mm": 0.001127, "joint_limit_violations": 0, "mean_solve_time_s": 0.002671, "eu_max_per_m": 1.249e-08, "rmse_u_per_m": 1.113e-08, "mean_newton_iters": 10.10},
+    "mpc5": {"status": "completed", "mean_error_mm": 0.008715, "rmse_mm": 0.008790, "max_error_mm": 0.009070, "std_mm": 0.001146, "joint_limit_violations": 0, "mean_solve_time_s": 0.008276, "eu_max_per_m": 1.199e-08, "rmse_u_per_m": 1.076e-08, "mean_newton_iters": 10.34}
+  }
+}

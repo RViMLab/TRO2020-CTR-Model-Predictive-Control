@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+results/**/*.npz
+results/**/*.csv
+results/python/
+cpp/build/
